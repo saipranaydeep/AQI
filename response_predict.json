@@ -1,0 +1,537 @@
+{
+  "city": "Delhi",
+  "lat": 28.6517178,
+  "lon": 77.2219388,
+  "overall_daily_aqi": [
+    {
+      "aqi": 63,
+      "category": "Satisfactory",
+      "color": "yellow",
+      "date": "2025-09-03",
+      "day": "Today",
+      "main_pollutant": "o3",
+      "value": 63.45,
+      "warning": "Satisfactory air quality."
+    },
+    {
+      "aqi": 105,
+      "category": "Moderately Polluted",
+      "color": "orange",
+      "date": "2025-09-04",
+      "day": "Tomorrow",
+      "main_pollutant": "o3",
+      "value": 103.83,
+      "warning": "Moderately Polluted air quality."
+    },
+    {
+      "aqi": 119,
+      "category": "Moderately Polluted",
+      "color": "orange",
+      "date": "2025-09-05",
+      "day": "05 Sep",
+      "main_pollutant": "o3",
+      "value": 113.21,
+      "warning": "Moderately Polluted air quality."
+    },
+    {
+      "aqi": 119,
+      "category": "Moderately Polluted",
+      "color": "orange",
+      "date": "2025-09-06",
+      "day": "06 Sep",
+      "main_pollutant": "o3",
+      "value": 113.4,
+      "warning": "Moderately Polluted air quality."
+    },
+    {
+      "aqi": 93,
+      "category": "Satisfactory",
+      "color": "yellow",
+      "date": "2025-09-07",
+      "day": "07 Sep",
+      "main_pollutant": "o3",
+      "value": 92.96,
+      "warning": "Satisfactory air quality."
+    },
+    {
+      "aqi": 61,
+      "category": "Satisfactory",
+      "color": "yellow",
+      "date": "2025-09-08",
+      "day": "08 Sep",
+      "main_pollutant": "o3",
+      "value": 60.61,
+      "warning": "Satisfactory air quality."
+    },
+    {
+      "aqi": 59,
+      "category": "Satisfactory",
+      "color": "yellow",
+      "date": "2025-09-09",
+      "day": "09 Sep",
+      "main_pollutant": "o3",
+      "value": 58.51,
+      "warning": "Satisfactory air quality."
+    }
+  ],
+  "predictions": {
+    "co": [
+      {
+        "aqi": 16,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-03",
+        "day": "Today",
+        "pollutant": "co",
+        "value": 327.15,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 19,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-04",
+        "day": "Tomorrow",
+        "value": 387.56,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 18,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-05",
+        "day": "05 Sep",
+        "value": 360.62,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 17,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-06",
+        "day": "06 Sep",
+        "value": 340.44,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 18,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-07",
+        "day": "07 Sep",
+        "value": 364.16,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 22,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-08",
+        "day": "08 Sep",
+        "value": 439.74,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 30,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-09",
+        "day": "09 Sep",
+        "value": 604.39,
+        "warning": "Good air quality."
+      }
+    ],
+    "no2": [
+      {
+        "aqi": 11,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-03",
+        "day": "Today",
+        "pollutant": "no2",
+        "value": 8.91,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 11,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-04",
+        "day": "Tomorrow",
+        "value": 8.47,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 10,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-05",
+        "day": "05 Sep",
+        "value": 8.2,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 11,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-06",
+        "day": "06 Sep",
+        "value": 9.0,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 18,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-07",
+        "day": "07 Sep",
+        "value": 14.3,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 26,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-08",
+        "day": "08 Sep",
+        "value": 20.93,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 41,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-09",
+        "day": "09 Sep",
+        "value": 32.97,
+        "warning": "Good air quality."
+      }
+    ],
+    "o3": [
+      {
+        "aqi": 63,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-03",
+        "day": "Today",
+        "pollutant": "o3",
+        "value": 63.45,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 105,
+        "category": "Moderately Polluted",
+        "color": "orange",
+        "date": "2025-09-04",
+        "day": "Tomorrow",
+        "value": 103.83,
+        "warning": "Moderately Polluted air quality."
+      },
+      {
+        "aqi": 119,
+        "category": "Moderately Polluted",
+        "color": "orange",
+        "date": "2025-09-05",
+        "day": "05 Sep",
+        "value": 113.21,
+        "warning": "Moderately Polluted air quality."
+      },
+      {
+        "aqi": 119,
+        "category": "Moderately Polluted",
+        "color": "orange",
+        "date": "2025-09-06",
+        "day": "06 Sep",
+        "value": 113.4,
+        "warning": "Moderately Polluted air quality."
+      },
+      {
+        "aqi": 93,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-07",
+        "day": "07 Sep",
+        "value": 92.96,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 61,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-08",
+        "day": "08 Sep",
+        "value": 60.61,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 59,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-09",
+        "day": "09 Sep",
+        "value": 58.51,
+        "warning": "Satisfactory air quality."
+      }
+    ],
+    "pm10": [
+      {
+        "aqi": 43,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-03",
+        "day": "Today",
+        "pollutant": "pm10",
+        "value": 43.0,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 54,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-04",
+        "day": "Tomorrow",
+        "value": 54.15,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 55,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-05",
+        "day": "05 Sep",
+        "value": 55.32,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 59,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-06",
+        "day": "06 Sep",
+        "value": 58.88,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 53,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-07",
+        "day": "07 Sep",
+        "value": 52.7,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 43,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-08",
+        "day": "08 Sep",
+        "value": 43.42,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 43,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-09",
+        "day": "09 Sep",
+        "value": 43.1,
+        "warning": "Good air quality."
+      }
+    ],
+    "pm2_5": [
+      {
+        "aqi": 38,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-03",
+        "day": "Today",
+        "pollutant": "pm2_5",
+        "value": 22.78,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 49,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-04",
+        "day": "Tomorrow",
+        "value": 29.12,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 50,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-05",
+        "day": "05 Sep",
+        "value": 29.95,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 53,
+        "category": "Satisfactory",
+        "color": "yellow",
+        "date": "2025-09-06",
+        "day": "06 Sep",
+        "value": 32.34,
+        "warning": "Satisfactory air quality."
+      },
+      {
+        "aqi": 0,
+        "category": "Out of Range",
+        "color": "gray",
+        "date": "2025-09-07",
+        "day": "07 Sep",
+        "value": 30.33,
+        "warning": "AQI beyond measurable limits."
+      },
+      {
+        "aqi": 49,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-08",
+        "day": "08 Sep",
+        "value": 29.25,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 47,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-09",
+        "day": "09 Sep",
+        "value": 27.96,
+        "warning": "Good air quality."
+      }
+    ],
+    "so2": [
+      {
+        "aqi": 13,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-03",
+        "day": "Today",
+        "pollutant": "so2",
+        "value": 10.44,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 19,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-04",
+        "day": "Tomorrow",
+        "value": 15.45,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 19,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-05",
+        "day": "05 Sep",
+        "value": 15.05,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 18,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-06",
+        "day": "06 Sep",
+        "value": 14.3,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 18,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-07",
+        "day": "07 Sep",
+        "value": 14.19,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 16,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-08",
+        "day": "08 Sep",
+        "value": 13.02,
+        "warning": "Good air quality."
+      },
+      {
+        "aqi": 17,
+        "category": "Good",
+        "color": "green",
+        "date": "2025-09-09",
+        "day": "09 Sep",
+        "value": 13.92,
+        "warning": "Good air quality."
+      }
+    ]
+  },
+  "today_pollutants": [
+    {
+      "aqi": 38,
+      "category": "Good",
+      "color": "green",
+      "date": "2025-09-03",
+      "day": "Today",
+      "pollutant": "pm2_5",
+      "value": 22.78,
+      "warning": "Good air quality."
+    },
+    {
+      "aqi": 43,
+      "category": "Good",
+      "color": "green",
+      "date": "2025-09-03",
+      "day": "Today",
+      "pollutant": "pm10",
+      "value": 43.0,
+      "warning": "Good air quality."
+    },
+    {
+      "aqi": 11,
+      "category": "Good",
+      "color": "green",
+      "date": "2025-09-03",
+      "day": "Today",
+      "pollutant": "no2",
+      "value": 8.91,
+      "warning": "Good air quality."
+    },
+    {
+      "aqi": 13,
+      "category": "Good",
+      "color": "green",
+      "date": "2025-09-03",
+      "day": "Today",
+      "pollutant": "so2",
+      "value": 10.44,
+      "warning": "Good air quality."
+    },
+    {
+      "aqi": 63,
+      "category": "Satisfactory",
+      "color": "yellow",
+      "date": "2025-09-03",
+      "day": "Today",
+      "pollutant": "o3",
+      "value": 63.45,
+      "warning": "Satisfactory air quality."
+    },
+    {
+      "aqi": 16,
+      "category": "Good",
+      "color": "green",
+      "date": "2025-09-03",
+      "day": "Today",
+      "pollutant": "co",
+      "value": 327.15,
+      "warning": "Good air quality."
+    }
+  ]
+}
