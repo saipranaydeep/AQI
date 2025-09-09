@@ -3,7 +3,7 @@ import axios from "axios";
 
 // Configuration
 const API_CONFIG = {
-  BASE_URL: "http://10.213.8.149:5000",
+  BASE_URL: "http://10.14.6.6:5000",
   TIMEOUT: 15000,
   MAX_RETRIES: 3,
   RETRY_DELAY: 1000,

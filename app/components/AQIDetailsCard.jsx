@@ -1,7 +1,7 @@
 import Feather from "@expo/vector-icons/Feather";
+import { LinearGradient } from "expo-linear-gradient";
 import { useState } from "react";
 import { Text, TouchableOpacity, View } from "react-native";
-import { LinearGradient } from "expo-linear-gradient";
 import AQIPanel from "./AQIPanel";
 import ForecastPanel from "./ForecastPanel";
 import WeatherPanel from "./WeatherPanel";
@@ -20,7 +20,7 @@ const AQIDetailsCard = ({ data }) => {
       case "AQI":
         return <AQIPanel data={data} />;
       case "Weather":
-        return <WeatherPanel weather={data.weather} />;
+        return <WeatherPanel weather={data} />;
       case "Forecast":
         return <ForecastPanel forecast={data.aqiForecast} />;
       default:

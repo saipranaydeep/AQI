@@ -119,9 +119,11 @@ const StatCard = ({ value, unit, label, icon, color = "#3B82F6" }) => (
 );
 
 const WeatherPanel = ({ weather }) => {
+  console.log("Here");
+  console.log(weather);
   const [forecastType, setForecastType] = useState("Hourly");
 
-  // Transform weather forecast data from API
+  // Transform weather weather data from API
   const getWeatherIcon = (precipitation, temperature) => {
     if (precipitation > 10) return "cloud-rain";
     if (temperature > 30) return "sun";
@@ -136,11 +138,11 @@ const WeatherPanel = ({ weather }) => {
     return "Partly Cloudy";
   };
 
-  // Generate hourly forecast (simulated from daily data)
+  // Generate hourly weather (simulated from daily data)
   const generateHourlyForecast = () => {
     const hours = ["Now", "3PM", "6PM", "9PM", "12AM", "3AM", "6AM", "9AM"];
-    const todayWeather = weather.forecast[0];
-
+    const todayWeather = weather.weather[0];
+    console.log(todayWeather);
     return hours.map((hour, index) => {
       // Simulate temperature variation throughout the day
       const tempVariation = Math.sin((index * Math.PI) / 4) * 3;
@@ -156,13 +158,16 @@ const WeatherPanel = ({ weather }) => {
     });
   };
 
-  // Transform API forecast to component format
+  // Transform API weather to component format
   const transformForecastData = () => {
-    return weather.forecast.map((day) => ({
+    console.log(weather.weather);
+    return weather.weather.map((day) => ({
       time: day.day,
       icon: getWeatherIcon(day.precipitation_mm, day.max_temp),
       temp: Math.round(day.max_temp),
       condition: getCondition(day.precipitation_mm, day.max_temp),
+      precipitation_mm: day.precipitation_mm,
+      wind: day.wind,
     }));
   };
 
@@ -170,9 +175,9 @@ const WeatherPanel = ({ weather }) => {
   const dailyForecast = transformForecastData();
 
   // Get current weather stats
-  const currentWeather = weather.forecast[0];
+  const currentWeather = weather.weather[0];
   const avgHumidity = 65; // Default as not in API
-  const windSpeed = Math.round(currentWeather.max_wind_speed_kmh);
+  const windSpeed = Math.round(currentWeather.wind);
   const uvIndex = currentWeather.max_temp > 25 ? "High" : "Moderate";
 
   return (

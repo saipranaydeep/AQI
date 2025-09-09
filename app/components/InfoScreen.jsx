@@ -16,7 +16,7 @@ const InfoScreen = ({ pollutant }) => {
   // Fetch data when component mounts or pollutant changes
   useEffect(() => {
     fetchData();
-  }, [pollutant, currentCity]);
+  }, [currentCity]);
 
   const fetchData = async () => {
     try {
@@ -44,6 +44,8 @@ const InfoScreen = ({ pollutant }) => {
     !aqiData ||
     !weatherData
   ) {
+    console.log(aqiData);
+    console.log(weatherData);
     return (
       <View
         style={{
@@ -80,19 +82,31 @@ const InfoScreen = ({ pollutant }) => {
     const so2 = todayPollutants.find((p) => p.pollutant === "so2");
     const co = todayPollutants.find((p) => p.pollutant === "co");
     const o3 = todayPollutants.find((p) => p.pollutant === "o3");
-
+    console.log(weatherData);
     return {
       value: today.aqi,
       level: today.category,
       pm2_5: Math.round(pm25?.value || 0),
       pm10: Math.round(pm10?.value || 0),
-      weather: {
-        temp: Math.round(weatherData.forecast[0]?.max_temp || 25),
-        condition: getWeatherCondition(weatherData.forecast[0]),
-        humidity: 65, // Default value as not in API response
-        wind: Math.round(weatherData.forecast[0]?.max_wind_speed_kmh || 10),
-        uv: "Moderate", // Default value as not in API response
-      },
+      weather: weatherData.forecast.map((day, index) => ({
+        /*
+        "date": "2025-09-09",
+      "day": "Today",
+      "max_temp": 34.6,
+      "max_wind_speed_kmh": 9.5,
+      "min_temp": 27.0,
+      "precipitation_mm": 0.1
+      */
+        date: day.date,
+        day: day.day,
+        max_temp: Math.round(day?.max_temp || 25),
+        min_temp: Math.round(day?.min_temp || 20),
+        condition: getWeatherCondition(day),
+        // humidity: 65, // Default value as not in API response
+        wind: Math.round(day?.max_wind_speed_kmh || 10),
+        ppt: day.precipitation_mm,
+        // uv: "Moderate", // Default value as not in API response
+      })),
       aqiForecast: aqiData.overall_daily_aqi.slice(1, 7).map((day, index) => ({
         day: day.day,
         date: formatDate(day.date),
@@ -230,6 +244,7 @@ const InfoScreen = ({ pollutant }) => {
   // Handle AQI tab specifically
   if (pollutant === "AQI") {
     const transformedData = transformDataForAQI();
+    console.log(transformedData);
     return (
       <ScrollView showsVerticalScrollIndicator={false}>
         <AQIDetailsCard data={transformedData} />

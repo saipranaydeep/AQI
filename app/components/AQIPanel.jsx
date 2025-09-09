@@ -161,68 +161,138 @@ const AQIPanel = ({ data }) => {
       </View>
 
       {/* Main AQI Display with Gradient */}
-      <LinearGradient
-        colors={[`${aqiInfo.color}08`, `${aqiInfo.color}03`]}
+      <View
         style={{
-          borderRadius: 28,
-          padding: 24,
-          marginBottom: 20,
-          borderWidth: 1,
-          borderColor: `${aqiInfo.color}20`,
+          flexDirection: "row",
+          justifyContent: "space-between",
+          gap: 12,
         }}
       >
-        <Text
+        <LinearGradient
+          colors={[`${aqiInfo.color}08`, `${aqiInfo.color}03`]}
           style={{
-            fontSize: 16,
-            fontWeight: "600",
-            color: "#6b7280",
-            marginBottom: 12,
-            textAlign: "center",
+            width: "45%",
+            borderRadius: 28,
+            padding: 24,
+            marginBottom: 20,
+            borderWidth: 1,
+            borderColor: `${aqiInfo.color}20`,
           }}
         >
-          Air Quality Index
-        </Text>
-
-        <View style={{ alignItems: "center", marginBottom: 20 }}>
           <Text
             style={{
-              fontSize: 84,
-              fontWeight: "900",
-              color: aqiInfo.color,
-              lineHeight: 90,
-              textShadowColor: `${aqiInfo.color}20`,
-              textShadowOffset: { width: 0, height: 2 },
-              textShadowRadius: 4,
+              fontSize: 16,
+              fontWeight: "600",
+              color: "#6b7280",
+              marginBottom: 12,
+              textAlign: "center",
             }}
           >
-            {data.value}
+            AQI (Indian St.)
           </Text>
 
-          <View
-            style={{
-              backgroundColor: aqiInfo.bgColor,
-              paddingVertical: 12,
-              paddingHorizontal: 24,
-              borderRadius: 25,
-              marginTop: 12,
-              borderWidth: 1,
-              borderColor: `${aqiInfo.color}30`,
-            }}
-          >
+          <View style={{ alignItems: "center", marginBottom: 20 }}>
             <Text
               style={{
-                fontSize: 18,
-                fontWeight: "700",
+                fontSize: 84,
+                fontWeight: "900",
                 color: aqiInfo.color,
-                letterSpacing: 0.5,
+                lineHeight: 90,
+                textShadowColor: `${aqiInfo.color}20`,
+                textShadowOffset: { width: 0, height: 2 },
+                textShadowRadius: 4,
               }}
             >
-              {data.level}
+              {data.value}
             </Text>
-          </View>
-        </View>
-      </LinearGradient>
 
+            <View
+              style={{
+                backgroundColor: aqiInfo.bgColor,
+                paddingVertical: 12,
+                paddingHorizontal: 24,
+                borderRadius: 25,
+                marginTop: 12,
+                borderWidth: 1,
+                borderColor: `${aqiInfo.color}30`,
+              }}
+            >
+              <Text
+                style={{
+                  fontSize: 18,
+                  fontWeight: "700",
+                  color: aqiInfo.color,
+                  letterSpacing: 0.5,
+                }}
+              >
+                {data.level}
+              </Text>
+            </View>
+          </View>
+        </LinearGradient>
+        <LinearGradient
+          colors={[`${aqiInfo.color}08`, `${aqiInfo.color}03`]}
+          style={{
+            width: "45%",
+            borderRadius: 28,
+            padding: 24,
+            marginBottom: 20,
+            borderWidth: 1,
+            borderColor: `${aqiInfo.color}20`,
+          }}
+        >
+          <Text
+            style={{
+              fontSize: 16,
+              fontWeight: "600",
+              color: "#6b7280",
+              marginBottom: 12,
+              textAlign: "center",
+            }}
+          >
+            AQI (American St.)
+          </Text>
+
+          <View style={{ alignItems: "center", marginBottom: 20 }}>
+            <Text
+              style={{
+                fontSize: 84,
+                fontWeight: "900",
+                color: aqiInfo.color,
+                lineHeight: 90,
+                textShadowColor: `${aqiInfo.color}20`,
+                textShadowOffset: { width: 0, height: 2 },
+                textShadowRadius: 4,
+              }}
+            >
+              {data.value}
+            </Text>
+
+            <View
+              style={{
+                backgroundColor: aqiInfo.bgColor,
+                paddingVertical: 12,
+                paddingHorizontal: 24,
+                borderRadius: 25,
+                marginTop: 12,
+                borderWidth: 1,
+                borderColor: `${aqiInfo.color}30`,
+              }}
+            >
+              <Text
+                style={{
+                  fontSize: 18,
+                  fontWeight: "700",
+                  color: aqiInfo.color,
+                  letterSpacing: 0.5,
+                }}
+              >
+                {data.level}
+              </Text>
+            </View>
+          </View>
+        </LinearGradient>
+      </View>
       {/* Weather Information */}
       <LinearGradient
         colors={["#667eea", "#764ba2"]}
@@ -272,7 +342,7 @@ const AQIPanel = ({ data }) => {
                 marginBottom: 4,
               }}
             >
-              {data.weather.temp}°C
+              {data.weather[0].max_temp}°C
             </Text>
             <Text
               style={{
@@ -282,7 +352,7 @@ const AQIPanel = ({ data }) => {
                 fontWeight: "500",
               }}
             >
-              {data.weather.condition}
+              {data.weather[0].condition}
             </Text>
           </View>
         </View>
@@ -303,17 +373,17 @@ const AQIPanel = ({ data }) => {
                   color="white"
                 />
               ),
-              value: `${data.weather.humidity}%`,
+              value: `${data.weather[0].humidity}%`,
               label: "Humidity",
             },
             {
               icon: <Feather name="wind" size={20} color="white" />,
-              value: `${data.weather.wind} km/h`,
+              value: `${data.weather[0].wind} km/h`,
               label: "Wind",
             },
             {
               icon: <Feather name="sun" size={20} color="white" />,
-              value: data.weather.uv,
+              value: data.weather[0].uv,
               label: "UV Index",
             },
           ].map((item, index) => (
