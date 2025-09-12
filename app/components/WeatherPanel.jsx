@@ -1,4 +1,5 @@
 import { Feather } from "@expo/vector-icons";
+import FontAwesome5 from "@expo/vector-icons/FontAwesome5";
 import { useState } from "react";
 import { ScrollView, Text, TouchableOpacity, View } from "react-native";
 
@@ -42,7 +43,11 @@ const HourlyForecastItem = ({ time, icon, temp, condition }) => (
         marginBottom: 8,
       }}
     >
-      <Feather name={icon} size={20} color="#3B82F6" />
+      {icon == "cloud-sun" ? (
+        <FontAwesome5 name="cloud-sun" size={20} color="#3B82F6" />
+      ) : (
+        <Feather name={icon} size={20} color="#3B82F6" />
+      )}
     </View>
     <Text
       style={{

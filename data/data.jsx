@@ -3,74 +3,49 @@
 // AQI Quality levels configuration
 const AQI_QUALITY_LEVELS = {
   Good: {
-    color: "#10b981",
-    backgroundColor: "#d1fae5",
+    color: "#00A000",
+    backgroundColor: "#E6F4E6",
     range: "0-50",
     description:
       "Air quality is considered satisfactory, and air pollution poses little or no risk.",
   },
   Satisfactory: {
-    color: "#22c55e",
-    backgroundColor: "#dcfce7",
+    color: "#FFD700",
+    backgroundColor: "#FFF9E6",
     range: "51-100",
     description:
       "Air quality is acceptable for most people. However, sensitive individuals may experience minor breathing discomfort.",
   },
-  Moderate: {
-    color: "#f59e0b",
-    backgroundColor: "#fef3c7",
-    range: "51-100",
-    description: "Air quality is acceptable for most people.",
-  },
   "Moderately Polluted": {
-    color: "#f97316",
-    backgroundColor: "#fed7aa",
+    color: "#FF8C00",
+    backgroundColor: "#FFF0E0",
     range: "101-200",
     description:
       "Members of sensitive groups may experience health effects. The general public is not likely to be affected.",
   },
   Poor: {
-    color: "#ef4444",
-    backgroundColor: "#fecaca",
+    color: "#FF0000",
+    backgroundColor: "#FFE6E6",
     range: "201-300",
     description:
       "Everyone may begin to experience health effects; members of sensitive groups may experience more serious health effects.",
   },
   "Very Poor": {
-    color: "#dc2626",
-    backgroundColor: "#fee2e2",
+    color: "#800080",
+    backgroundColor: "#F0E6F0",
     range: "301-400",
     description:
       "Health warnings of emergency conditions. The entire population is more likely to be affected.",
   },
   Severe: {
-    color: "#7c2d12",
-    backgroundColor: "#fed7d7",
+    color: "#800000",
+    backgroundColor: "#F0E6E6",
     range: "401-500",
     description:
       "Health alert: everyone may experience more serious health effects.",
   },
-  Hazardous: {
-    color: "#7c2d12",
-    backgroundColor: "#fed7d7",
-    range: "500+",
-    description:
-      "Health warnings of emergency conditions. The entire population is at risk.",
-  },
-  Unhealthy: {
-    color: "#ef4444",
-    backgroundColor: "#fecaca",
-    range: "151-200",
-    description:
-      "Everyone may begin to experience health effects; members of sensitive groups may experience more serious health effects.",
-  },
-  "Unhealthy for Sensitive Groups": {
-    color: "#f97316",
-    backgroundColor: "#fed7aa",
-    range: "101-150",
-    description: "Members of sensitive groups may experience health effects.",
-  },
 };
+
 
 // Trend indicators configuration
 const TREND_INDICATORS = {

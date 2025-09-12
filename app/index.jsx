@@ -140,15 +140,14 @@ function AppContent() {
 
   // Handle city change
   const handleCityChange = (newCity) => {
+    console.log("clicked");
     if (newCity && newCity !== selectedCity) {
       setSelectedCity(newCity);
 
       // Optional: Show confirmation
-      // Alert.alert(
-      //   "City Changed",
-      //   `Now showing data for ${newCity}`,
-      //   [{ text: "OK" }]
-      // );
+      Alert.alert("City Changed", `Now showing data for ${newCity}`, [
+        { text: "OK" },
+      ]);
     }
   };
 

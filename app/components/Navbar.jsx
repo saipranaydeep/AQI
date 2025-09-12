@@ -64,7 +64,7 @@ const Navbar = ({ onCityChange, selectedCity = "Delhi" }) => {
 
   const handleCitySelect = (city) => {
     setSearchQuery(city);
-    setShowSuggestions(false);
+    setShowSuggestions(false); // ✅ Close dropdown after selection
     if (onCityChange && isValidCityName(city)) {
       onCityChange(city);
     }
@@ -75,7 +75,6 @@ const Navbar = ({ onCityChange, selectedCity = "Delhi" }) => {
     if (isValidCityName(trimmedQuery)) {
       handleCitySelect(trimmedQuery);
     } else if (trimmedQuery.length > 0) {
-      // Show error for invalid city name
       alert("Please enter a valid city name");
     }
   };
@@ -188,7 +187,7 @@ const Navbar = ({ onCityChange, selectedCity = "Delhi" }) => {
             />
             {searchQuery.length > 0 && (
               <TouchableOpacity
-                onPress={clearSearch}
+                onPress={clearSearch} // ✅ fixed
                 style={{
                   padding: 4,
                   backgroundColor: "rgba(255,255,255,0.2)",

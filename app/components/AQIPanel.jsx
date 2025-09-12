@@ -8,47 +8,48 @@ const { width } = Dimensions.get("window");
 const aqiScale = [
   {
     level: "Good",
-    color: "#10b981",
-    bgColor: "#d1fae5",
+    color: "#00A000", // Green
+    bgColor: "#E6F4E6", // Light green
     range: "0-50",
     flex: 50,
   },
   {
-    level: "Moderate",
-    color: "#f59e0b",
-    bgColor: "#fef3c7",
+    level: "Satisfactory",
+    color: "#FFD700", // Yellow
+    bgColor: "#FFF9E6", // Light yellow
     range: "51-100",
     flex: 50,
   },
   {
+    level: "Moderately Polluted",
+    color: "#FF8C00", // Orange
+    bgColor: "#FFF0E0", // Light orange
+    range: "101-200",
+    flex: 50,
+  },
+  {
     level: "Poor",
-    color: "#f97316",
-    bgColor: "#fed7aa",
-    range: "101-150",
-    flex: 50,
-  },
-  {
-    level: "Unhealthy",
-    color: "#ef4444",
-    bgColor: "#fecaca",
-    range: "151-200",
-    flex: 50,
-  },
-  {
-    level: "Severe",
-    color: "#8b5cf6",
-    bgColor: "#e9d5ff",
+    color: "#FF0000", // Red
+    bgColor: "#FFE6E6", // Light red
     range: "201-300",
     flex: 50,
   },
   {
-    level: "Hazardous",
-    color: "#7c2d12",
-    bgColor: "#fed7d7",
-    range: "300+",
-    flex: 100,
+    level: "Very Poor",
+    color: "#800080", // Purple
+    bgColor: "#F0E6F0", // Light purple
+    range: "301-400",
+    flex: 50,
+  },
+  {
+    level: "Severe",
+    color: "#800000", // Maroon
+    bgColor: "#F0E6E6", // Light maroon
+    range: "401-500",
+    flex: 50,
   },
 ];
+
 
 const getAQIInfo = (level) => {
   const scale = aqiScale.find((item) => item.level === level);
@@ -161,75 +162,75 @@ const AQIPanel = ({ data }) => {
       </View>
 
       {/* Main AQI Display with Gradient */}
-      <View
+      <LinearGradient
+        colors={[`${aqiInfo.color}08`, `${aqiInfo.color}03`]}
+        style={{
+          // width: "45%",
+          borderRadius: 28,
+          padding: 24,
+          marginBottom: 20,
+          borderWidth: 1,
+          borderColor: `${aqiInfo.color}20`,
+        }}
+      >
+        <Text
+          style={{
+            fontSize: 16,
+            fontWeight: "600",
+            color: "#6b7280",
+            marginBottom: 12,
+            textAlign: "center",
+          }}
+        >
+          AQI
+        </Text>
+
+        <View style={{ alignItems: "center", marginBottom: 20 }}>
+          <Text
+            style={{
+              fontSize: 84,
+              fontWeight: "900",
+              color: aqiInfo.color,
+              lineHeight: 90,
+              textShadowColor: `${aqiInfo.color}20`,
+              textShadowOffset: { width: 0, height: 2 },
+              textShadowRadius: 4,
+            }}
+          >
+            {data.value}
+          </Text>
+
+          <View
+            style={{
+              backgroundColor: aqiInfo.bgColor,
+              paddingVertical: 12,
+              paddingHorizontal: 24,
+              borderRadius: 25,
+              marginTop: 12,
+              borderWidth: 1,
+              borderColor: `${aqiInfo.color}30`,
+            }}
+          >
+            <Text
+              style={{
+                fontSize: 18,
+                fontWeight: "700",
+                color: aqiInfo.color,
+                letterSpacing: 0.5,
+              }}
+            >
+              {data.level}
+            </Text>
+          </View>
+        </View>
+      </LinearGradient>
+      {/* <View
         style={{
           flexDirection: "row",
           justifyContent: "space-between",
           gap: 12,
         }}
       >
-        <LinearGradient
-          colors={[`${aqiInfo.color}08`, `${aqiInfo.color}03`]}
-          style={{
-            width: "45%",
-            borderRadius: 28,
-            padding: 24,
-            marginBottom: 20,
-            borderWidth: 1,
-            borderColor: `${aqiInfo.color}20`,
-          }}
-        >
-          <Text
-            style={{
-              fontSize: 16,
-              fontWeight: "600",
-              color: "#6b7280",
-              marginBottom: 12,
-              textAlign: "center",
-            }}
-          >
-            AQI (Indian St.)
-          </Text>
-
-          <View style={{ alignItems: "center", marginBottom: 20 }}>
-            <Text
-              style={{
-                fontSize: 84,
-                fontWeight: "900",
-                color: aqiInfo.color,
-                lineHeight: 90,
-                textShadowColor: `${aqiInfo.color}20`,
-                textShadowOffset: { width: 0, height: 2 },
-                textShadowRadius: 4,
-              }}
-            >
-              {data.value}
-            </Text>
-
-            <View
-              style={{
-                backgroundColor: aqiInfo.bgColor,
-                paddingVertical: 12,
-                paddingHorizontal: 24,
-                borderRadius: 25,
-                marginTop: 12,
-                borderWidth: 1,
-                borderColor: `${aqiInfo.color}30`,
-              }}
-            >
-              <Text
-                style={{
-                  fontSize: 18,
-                  fontWeight: "700",
-                  color: aqiInfo.color,
-                  letterSpacing: 0.5,
-                }}
-              >
-                {data.level}
-              </Text>
-            </View>
-          </View>
-        </LinearGradient>
         <LinearGradient
           colors={[`${aqiInfo.color}08`, `${aqiInfo.color}03`]}
           style={{
@@ -292,7 +293,7 @@ const AQIPanel = ({ data }) => {
             </View>
           </View>
         </LinearGradient>
-      </View>
+      </View> */}
       {/* Weather Information */}
       <LinearGradient
         colors={["#667eea", "#764ba2"]}

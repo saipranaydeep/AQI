@@ -5,10 +5,9 @@ import AQIDetailsCard from "./AQIDetailsCard";
 import CityAQIListItem from "./CityAQIListItem";
 import QuickStats from "./QuickStats";
 
-const InfoScreen = ({ pollutant }) => {
+const InfoScreen = ({ pollutant, selectedCity }) => {
   const [aqiData, setAqiData] = useState(null);
   const [weatherData, setWeatherData] = useState(null);
-  const [currentCity, setCurrentCity] = useState("Delhi");
 
   const aqiMutation = useAqiMutation();
   const weatherMutation = useWeatherForecastMutation();
@@ -16,16 +15,16 @@ const InfoScreen = ({ pollutant }) => {
   // Fetch data when component mounts or pollutant changes
   useEffect(() => {
     fetchData();
-  }, [currentCity]);
+  }, [selectedCity]);
 
   const fetchData = async () => {
     try {
       // Fetch AQI data
-      const aqiResponse = await aqiMutation.mutateAsync(currentCity);
+      const aqiResponse = await aqiMutation.mutateAsync(selectedCity);
       setAqiData(aqiResponse);
 
       // Fetch weather data
-      const weatherResponse = await weatherMutation.mutateAsync(currentCity);
+      const weatherResponse = await weatherMutation.mutateAsync(selectedCity);
       setWeatherData(weatherResponse);
     } catch (error) {
       console.error("Error fetching data:", error);
@@ -64,7 +63,7 @@ const InfoScreen = ({ pollutant }) => {
             textAlign: "center",
           }}
         >
-          Fetching air quality data for {currentCity}...
+          Fetching air quality data for {selectedCity}...
         </Text>
       </View>
     );
@@ -86,6 +85,7 @@ const InfoScreen = ({ pollutant }) => {
     return {
       value: today.aqi,
       level: today.category,
+      color: today.color,
       pm2_5: Math.round(pm25?.value || 0),
       pm10: Math.round(pm10?.value || 0),
       weather: weatherData.forecast.map((day, index) => ({
